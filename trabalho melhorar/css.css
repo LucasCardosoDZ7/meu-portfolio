@@ -1,0 +1,61 @@
+body{
+    background-image: url(img/img1.webp);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 150%;
+    margin: 0px;
+}
+ .menu{
+    padding-top: 0px;
+    text-align: right;
+    float: right;
+    margin-top: 35px;
+
+ }
+ .menu a{
+    color: black;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 15px;
+    font-size: 25px;
+}
+ #top{
+    width: 100%;
+    background-color:white;
+ }
+ .texto p{
+    font-size: 30px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: whitesmoke;
+    text-align: justify;
+    padding: 10px;
+ }
+ .texto2 p{
+    font-size: 30px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: whitesmoke;
+    text-align: justify;
+ }
+ .img1 img{
+    right: auto;
+    height: 200px;
+ }
+ .titulo1 h1{
+    color: whitesmoke;
+ }
+ .texto3 p{
+    font-size: 30px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: whitesmoke;
+ }
+ .img2 img{
+    right: auto;
+    height: 200px;
+ }
+ .texto4 p{
+    font-size: 30px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: whitesmoke;
+ }
+
+ 
